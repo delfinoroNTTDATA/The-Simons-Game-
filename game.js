@@ -23,12 +23,10 @@ $(".btn").on("click", function () {
 
 function startGame() {
     if (!started) {
-      setTimout(function() {
-      } , 1000);
+      $("#startGameButton").addClass("hide");
+      $(".btn").removeClass("hide").css("display", "");  
       nextSequence();
       started = true
-      $("#startGameButton").addClass("hide");
-      $(".btn").removeClass("hide").css("display", "");
     }
 }
 
