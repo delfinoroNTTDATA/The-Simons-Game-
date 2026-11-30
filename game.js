@@ -23,6 +23,8 @@ $(".btn").on("click", function () {
 
 function startGame() {
     if (!started) {
+      setTimout(function() {
+      } , 1000);
       nextSequence();
       started = true
       $("#startGameButton").addClass("hide");
